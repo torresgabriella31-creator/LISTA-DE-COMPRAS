@@ -1,0 +1,20 @@
+body{
+    background-color:bisque;
+}
+
+#título{
+    color: blue;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.itens{
+    font-size: 18px;
+    color: black;
+}
+.cesta{
+    width: 500px;
+    border-radius: 15px;
+    display: block;
+    margin: 20px; /*centraliza*/
+}
